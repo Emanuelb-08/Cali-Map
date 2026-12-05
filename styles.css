@@ -67,14 +67,16 @@ body.modal-open {
     color: #fff;
     text-decoration: none;
     font-weight: 500;
-    transition: color 0.3s ease;
+    transition: color 0.3s ease, text-shadow 0.3s ease, border-color 0.3s ease;
     border-bottom: 2px solid transparent;
     padding-bottom: 5px;
 }
 
-.nav-links a:hover {
-    color: #28a745;
-    border-bottom-color: #28a745;
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: #7dd3fc;
+    border-bottom-color: #7dd3fc;
+    text-shadow: 0 0 6px rgba(125, 211, 252, 0.8), 0 0 14px rgba(125, 211, 252, 0.55);
 }
 
 /* Language Switcher */
