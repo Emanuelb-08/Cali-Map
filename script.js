@@ -168,9 +168,12 @@ function initMap() {
 
     points.forEach((point) => {
         const marker = L.circleMarker(point.coords, { radius: 9, color: '#ffffff', weight: 2, fillColor: colors[point.category], fillOpacity: 0.9, category: point.category }).addTo(map);
-        marker.bindPopup(`<div class="map-popover"><strong>${point.name}</strong><span>${point.type}</span><small>Click marker to view experience</small></div>`, { closeButton: true, className: 'custom-map-popup', offset: [0, -10] });
+        marker.bindPopup(`<div class="map-popover"><strong>${point.name}</strong><span>${point.type}</span><small>Double-click marker to view experience</small></div>`, { closeButton: true, className: 'custom-map-popup', offset: [0, -10] });
         marker.bindTooltip(point.type, { direction: 'top', opacity: 0.9, className: 'custom-map-tooltip' });
-        marker.on('click', () => goToExperience(point));
+        marker.on('dblclick', (event) => {
+            L.DomEvent.stopPropagation(event);
+            goToExperience(point);
+        });
         markers.push(marker);
         bounds.push(point.coords);
     });
