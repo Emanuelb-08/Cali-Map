@@ -176,7 +176,7 @@ body.modal-open {
 /* subsection cards */
 .subsection {
     background: linear-gradient(180deg, rgba(0,31,63,0.88), rgba(15,20,25,0.94));
-    border: 1px solid rgba(40, 167, 69, 0.28);
+    border: 1px solid rgba(125, 211, 252, 0.28);
     border-radius: 18px;
     overflow: hidden;
     box-shadow: 0 10px 24px rgba(0,0,0,0.22);
@@ -185,7 +185,7 @@ body.modal-open {
 
 .subsection:hover {
     transform: translateY(-3px);
-    box-shadow: 0 14px 28px rgba(40,167,69,0.16);
+    box-shadow: 0 14px 28px rgba(125,211,252,0.16);
 }
 
 .subsection-title {
@@ -209,13 +209,13 @@ body.modal-open {
 .subsection-title::after {
     content: '+';
     font-size: 1.8rem;
-    color: #28a745;
+    color: #7dd3fc;
     line-height: 1;
     flex-shrink: 0;
 }
 
 .subsection.is-open .subsection-title {
-    background: linear-gradient(135deg, rgba(0,61,92,1), rgba(40,167,69,0.28));
+    background: linear-gradient(135deg, rgba(0,61,92,1), rgba(125,211,252,0.28));
 }
 
 .subsection.is-open .subsection-title::after {
@@ -366,7 +366,7 @@ body.modal-open {
 
 .slide:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(40, 167, 69, 0.3);
+    box-shadow: 0 12px 30px rgba(125, 211, 252, 0.3);
 }
 
 .slide-image {
@@ -395,7 +395,7 @@ body.modal-open {
 
 .slide-content h4 {
     font-size: 22px;
-    color: #28a745;
+    color: #7dd3fc;
     margin-bottom: 12px;
     font-weight: 600;
 }
